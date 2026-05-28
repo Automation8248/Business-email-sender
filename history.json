@@ -1559,5 +1559,33 @@
         "date": "2026-05-27 04:00",
         "subject": "Patients are choosing others right now",
         "status": "Sent"
+    },
+    {
+        "name": "Friend",
+        "email": "sanmiguelfamilydental@gmail.com",
+        "date": "2026-05-28 03:48",
+        "subject": "Your clinic deserves more visibility",
+        "status": "Sent"
+    },
+    {
+        "name": "Friend",
+        "email": "lorelli.j00@gmail.com",
+        "date": "2026-05-28 03:48",
+        "subject": "Your competitors are getting your patients",
+        "status": "Sent"
+    },
+    {
+        "name": "Friend",
+        "email": "rogerhennesseydmd@gmail.com",
+        "date": "2026-05-28 03:48",
+        "subject": "You\u2019re losing ready-to-book patients",
+        "status": "Sent"
+    },
+    {
+        "name": "Friend",
+        "email": "appledentalsandiego@gmail.com",
+        "date": "2026-05-28 03:48",
+        "subject": "Not on Page 1 = lost patients",
+        "status": "Sent"
     }
 ]
